@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <title>Checkout | NEXGRIP</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="checkout.css">
+  <script src="checkout.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="inner-page">
+    <!-- SPLASH SCREEN -->
+  <div class="splash" id="splash">
+    <div class="splash-content">
+      <div class="splash-symbol">N<span>.</span></div>
+      <h1>NEXGRIP</h1>
+      <p>UPGRADE YOUR SETUP.</p>
+      <div class="loader"><span></span></div>
+    </div>
+  </div>
+
+<header class="navbar">
+  <a href="index.html" class="logo">NEX<span>GRIP</span><i>.</i></a>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="index.html#collections">Collections</a>
+    <a href="index.html#shop">Shop</a>
+  </nav>
+  <a href="index.html#shop" class="nav-cta">CONTINUE SHOPPING ↗</a>
+</header>
+
+<main class="checkout-page">
+  <div class="checkout-heading">
+    <span class="product-eyebrow">YOUR NEXGRIP</span>
+    <h1>CHECKOUT<span>.</span></h1>
+    <p>Review your setup upgrades.</p>
+  </div>
+
+  <div class="checkout-layout">
+    <section class="checkout-panel">
+      <div class="checkout-section-heading">
+        <span>01 / YOUR ORDER</span>
+        <a href="index.html#shop">ADD MORE +</a>
+      </div>
+
+      <div id="checkoutItems" class="checkout-items"></div>
+
+      <div class="checkout-total">
+        <span>DEMO SUBTOTAL</span>
+        <strong id="checkoutTotal">EGP 0</strong>
+      </div>
+      <p class="checkout-disclaimer">
+        Product prices are concepts until officially confirmed.
+        Items marked COMING SOON are not available for purchase.
+      </p>
+    </section>
+
+    <section class="checkout-panel">
+      <div class="checkout-section-heading">
+        <span>02 / CUSTOMER DETAILS</span>
+        <span>DEMO ONLY</span>
+      </div>
+
+      <form id="checkoutForm">
+        <label for="customerName">FULL NAME</label>
+        <input id="customerName" name="name" required maxlength="80"
+          placeholder="Your name">
+
+        <label for="customerEmail">EMAIL ADDRESS</label>
+        <input id="customerEmail" name="email" type="email" required
+          maxlength="120" placeholder="you@example.com">
+
+        <label for="customerPhone">PHONE NUMBER</label>
+        <input id="customerPhone" name="phone" type="tel" required
+          maxlength="25" placeholder="Your phone number">
+
+        <label for="customerCity">CITY</label>
+        <input id="customerCity" name="city" required maxlength="60"
+          placeholder="Your city">
+
+        <label for="customerAddress">DELIVERY ADDRESS</label>
+        <textarea id="customerAddress" name="address" required
+          maxlength="250" placeholder="Your delivery address"></textarea>
+
+        <button class="btn-primary checkout-submit" type="submit">
+          REVIEW DEMO ORDER ↗
+        </button>
+      </form>
+
+      <div id="checkoutMessage" class="checkout-message" hidden></div>
+
+      <p class="checkout-security">
+        <strong>DEMO CHECKOUT</strong><br>
+        No payment is collected. No order is sent or placed.
+        This page does not store or transmit your details.
+      </p>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <a href="index.html" class="logo">NEX<span>GRIP</span><i>.</i></a>
+    <p>UPGRADE YOUR SETUP. OWN YOUR GAME.</p>
+    <a href="index.html" class="back-top">BACK TO STORE ↑</a>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 NEXGRIP. ALL RIGHTS RESERVED.</span>
+    <span>INDEPENDENT GAMING ACCESSORIES BRAND.</span>
+  </div>
+</footer>
+
+</body>
+</html>
